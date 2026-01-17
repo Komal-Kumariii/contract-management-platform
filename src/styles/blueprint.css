@@ -1,0 +1,20 @@
+.blueprint-container {
+  margin-bottom: 24px;
+}
+
+.field-buttons button {
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.blueprint-container {
+  background-color: white;
+  padding: 16px;
+  margin-bottom: 24px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.field-buttons {
+  margin-bottom: 12px;
+}
