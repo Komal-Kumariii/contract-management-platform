@@ -21,17 +21,27 @@ export default function BlueprintPage() {
     setName("");
   };
 
-  const handleAddField = (blueprintId: string, type: FieldType) => {
-    const newField: BlueprintField = {
-      id: crypto.randomUUID(),
-      type,
-      label: `${type} field`,
-      x: 50,
-      y: 50,
-    };
+const defaultLabels: Record<FieldType, string> = {
+  text: "Client Name",
+  date: "Contract Start Date",
+  checkbox: "Accepted Terms",
+  signature: "Authorized Signature",
+};
 
-    addFieldToBlueprint(blueprintId, newField);
+
+  const handleAddField = (blueprintId: string, type: FieldType) => {
+  const newField: BlueprintField = {
+    id: crypto.randomUUID(),
+    type,
+    label: defaultLabels[type],
+    x: 50,
+    y: 50,
   };
+
+  addFieldToBlueprint(blueprintId, newField);
+};
+
+
 
   return (
     <div>
